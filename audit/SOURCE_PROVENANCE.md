@@ -25,17 +25,15 @@ The primary mathematical source is
 Markdown proofs are the mathematical specification.  Python laboratories are
 finite or numerical evidence.  Neither is a Lean proof dependency.  Only
 registered declarations in the public import closure that pass the pinned
-kernel build and named axiom audit may back the 20 unconditional
-`KERNEL_CHECKED` claims.  The `CONDITIONAL` FS-003 row cites a kernel-audited
-implication but leaves its stated CFC hypothesis open; it is not counted among
-the 20 unconditional claims.  FS-004 remains `OPEN`, and Weyl remains
-`FUTURE_LAYER`, both without theorem evidence.
+kernel build and named axiom audit may back the 22 `KERNEL_CHECKED` claims.
+The normalized finite-section and finite-Poisson limits are included in those
+22 rows. Weyl remains `FUTURE_LAYER` without theorem evidence.
 
 ## Generated evidence
 
 `audit/evidence/source-provenance.json` records the verified source set and
 digests for the exact audit run.  The audit manifest hashes that report.  Both
-are included in the checksummed, permanent v2 release bundle.
+are included in the checksummed, permanent v2.1 release bundle.
 
 ## Recovery provenance
 

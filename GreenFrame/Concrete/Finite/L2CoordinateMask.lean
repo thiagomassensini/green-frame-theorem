@@ -8,7 +8,7 @@ coordinate predicate is packaged as an idempotent contractive continuous
 linear map.
 -/
 
-open scoped ENNReal lp
+open scoped ENNReal InnerProductSpace lp
 
 namespace GreenFrame.Concrete
 
@@ -101,5 +101,23 @@ theorem l2CoordinateMask_idempotent
       l2CoordinateMaskCLM keep := by
   ext x i
   by_cases hi : keep i <;> simp [hi]
+
+/-- A coordinate mask is an orthogonal projection: besides being idempotent,
+it is self-adjoint for the canonical `ℓ²` inner product. -/
+theorem l2CoordinateMask_isSelfAdjoint
+    {iota : Type*} (keep : iota → Prop) [DecidablePred keep] :
+    IsSelfAdjoint (l2CoordinateMaskCLM keep) := by
+  apply LinearMap.IsSymmetric.isSelfAdjoint
+  intro x y
+  rw [lp.inner_eq_tsum, lp.inner_eq_tsum]
+  apply tsum_congr
+  intro i
+  by_cases hi : keep i <;> simp [hi]
+
+@[simp]
+private theorem l2CoordinateMask_adjoint
+    {iota : Type*} (keep : iota → Prop) [DecidablePred keep] :
+    (l2CoordinateMaskCLM keep).adjoint = l2CoordinateMaskCLM keep :=
+  (l2CoordinateMask_isSelfAdjoint keep).adjoint_eq
 
 end GreenFrame.Concrete

@@ -120,7 +120,7 @@ because it belongs to `G1`, which is external in the v2 split.
   not construct this Poisson map.
 - The horizontal off-base theorem is an elementary-atlas resolution; it does
   not imply Poisson reconstruction.
-- `ABGF-FS-004`, strong convergence of finite Poisson operators, is `OPEN`
-  and has no theorem IDs in v2.
+- `ABGF-FS-004`, strong convergence of the common-space finite Poisson
+  operators, is proved by `GF-510` and `GF-511` in v2.1.
 - `ABGF-WEYL-001` is `FUTURE_LAYER`. A static bounded map `M_AB` is not the
   parameter-dependent Schur complement of a `log n` generator.

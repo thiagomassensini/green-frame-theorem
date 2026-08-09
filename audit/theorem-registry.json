@@ -1,6 +1,6 @@
 {
   "schema": "org.green-frame.theorem-registry/v1",
-  "count": 494,
+  "count": 511,
   "theorems": [
     {
       "id": "GF-001",
@@ -2471,6 +2471,91 @@
       "id": "GF-494",
       "name": "concreteEmbeddedCanonicalAnalysis_tendsto_of_extendedInverseSqrt_tendsto",
       "qualified": "GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto_of_extendedInverseSqrt_tendsto"
+    },
+    {
+      "id": "GF-495",
+      "name": "l2CoordinateMask_isSelfAdjoint",
+      "qualified": "GreenFrame.Concrete.l2CoordinateMask_isSelfAdjoint"
+    },
+    {
+      "id": "GF-496",
+      "name": "l2ProductMap_isSelfAdjoint",
+      "qualified": "GreenFrame.Concrete.l2ProductMap_isSelfAdjoint"
+    },
+    {
+      "id": "GF-497",
+      "name": "stateCoordinateCutoff_isSelfAdjoint",
+      "qualified": "GreenFrame.Concrete.stateCoordinateCutoff_isSelfAdjoint"
+    },
+    {
+      "id": "GF-498",
+      "name": "concreteCoefficientCutoff_isSelfAdjoint",
+      "qualified": "GreenFrame.Concrete.concreteCoefficientCutoff_isSelfAdjoint"
+    },
+    {
+      "id": "GF-499",
+      "name": "stateCoordinateCutoff_adjoint",
+      "qualified": "GreenFrame.Concrete.stateCoordinateCutoff_adjoint"
+    },
+    {
+      "id": "GF-500",
+      "name": "concreteCoefficientCutoff_adjoint",
+      "qualified": "GreenFrame.Concrete.concreteCoefficientCutoff_adjoint"
+    },
+    {
+      "id": "GF-501",
+      "name": "stateCoordinateCutoff_complement_idempotent",
+      "qualified": "GreenFrame.Concrete.stateCoordinateCutoff_complement_idempotent"
+    },
+    {
+      "id": "GF-502",
+      "name": "stateCoordinateCutoff_pythagorean",
+      "qualified": "GreenFrame.Concrete.stateCoordinateCutoff_pythagorean"
+    },
+    {
+      "id": "GF-503",
+      "name": "stateCoordinateCutoff_complement_re_inner",
+      "qualified": "GreenFrame.Concrete.stateCoordinateCutoff_complement_re_inner"
+    },
+    {
+      "id": "GF-504",
+      "name": "strong_comp_tendsto",
+      "qualified": "GreenFrame.Concrete.strong_comp_tendsto"
+    },
+    {
+      "id": "GF-505",
+      "name": "cfc_strong_tendsto_of_common_bounds",
+      "qualified": "GreenFrame.Concrete.cfc_strong_tendsto_of_common_bounds"
+    },
+    {
+      "id": "GF-506",
+      "name": "concreteEmbeddedFiniteAnalysis_norm_le",
+      "qualified": "GreenFrame.Concrete.concreteEmbeddedFiniteAnalysis_norm_le"
+    },
+    {
+      "id": "GF-507",
+      "name": "concreteEmbeddedFiniteAnalysis_adjoint_tendsto",
+      "qualified": "GreenFrame.Concrete.concreteEmbeddedFiniteAnalysis_adjoint_tendsto"
+    },
+    {
+      "id": "GF-508",
+      "name": "extendedFiniteInverseSqrt_tendsto",
+      "qualified": "GreenFrame.Concrete.extendedFiniteInverseSqrt_tendsto"
+    },
+    {
+      "id": "GF-509",
+      "name": "concreteEmbeddedCanonicalAnalysis_tendsto",
+      "qualified": "GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto"
+    },
+    {
+      "id": "GF-510",
+      "name": "concreteEmbeddedFinitePoisson_intertwining",
+      "qualified": "GreenFrame.Concrete.concreteEmbeddedFinitePoisson_intertwining"
+    },
+    {
+      "id": "GF-511",
+      "name": "concreteEmbeddedFinitePoisson_tendsto",
+      "qualified": "GreenFrame.Concrete.concreteEmbeddedFinitePoisson_tendsto"
     }
   ]
 }

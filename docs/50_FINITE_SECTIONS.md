@@ -2,8 +2,8 @@
 
 The finite-section layer uses literal coordinate masks in the same ambient
 state and coefficient spaces as the infinite operator. Its exact results are
-uniform finite bounds and strong convergence of the unnormalized analysis.
-Normalized convergence is conditional; finite-Poisson convergence is open.
+uniform finite bounds and strong convergence of the unnormalized analysis,
+the normalized Parseval analysis, and the ambient Poisson operators.
 
 ## Literal masks
 
@@ -70,7 +70,7 @@ S_N f = Q_N T P_N f -> T f.
 This exact common-space theorem is
 `GF-493 GreenFrame.Concrete.concreteEmbeddedFiniteAnalysis_tendsto`.
 
-## Conditional normalized limit: `ABGF-FS-003`
+## Normalized limit: `ABGF-FS-003`
 
 To avoid a kernel on the complement of `H_N`, define the common-space finite
 frame extension
@@ -88,42 +88,65 @@ R_N = CFC.rpow(Fhat_N, -1/2),
 V_N = S_N R_N.
 ```
 
-In this row, `V_N` means exactly this common-space composition. V2 does not
-also claim an identification with a separately bundled finite-domain
-normalization.
+In this row, `V_N` means exactly this common-space composition.
 
-The registered theorem is
+The extended operators share the spectral interval
 
 ```text
-GF-494 GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto_of_extendedInverseSqrt_tendsto
+[1/2, finiteFrameSpectralUpper omega].
 ```
 
-and proves the implication
+Self-adjointness of the coordinate masks gives strong convergence of both
+`S_N` and `S_N†`. Polynomial strong convergence follows by induction, and
+Weierstrass approximation upgrades it to continuous real CFC functions on
+that interval. Therefore
 
 ```text
-[for every f, R_N f -> F^(-1/2) f]
-  ==> [for every f, V_N f -> V f].
+R_N f -> F^(-1/2) f,
+V_N f -> V f.
 ```
 
-The antecedent is not discharged in v2. It is the missing strong
-continuous-functional-calculus limit for the inverse square roots. For this
-reason the ledger status is `CONDITIONAL`, not `KERNEL_CHECKED`, even though
-the implication itself is a registered theorem.
+Registry evidence is:
 
-## Open finite-Poisson limit: `ABGF-FS-004`
+- `GF-505 GreenFrame.Concrete.cfc_strong_tendsto_of_common_bounds`;
+- `GF-508 GreenFrame.Concrete.extendedFiniteInverseSqrt_tendsto`;
+- `GF-509 GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto`.
 
-V2 constructs neither a finite normalized external pseudoinverse compatible
-with the above common-space model nor a theorem that finite Poisson maps
-converge strongly to `M_AB`. Accordingly:
+## Finite-Poisson limit: `ABGF-FS-004`
+
+Let `A_N` and `D_N` be the external and bulk components of `S_N`. The raw
+external Gram has the expected kernel on the discarded state coordinates, so
+define its common-space extension and the finite Poisson operator by
 
 ```text
-ABGF-FS-004 = OPEN
-theorem IDs = []
+GhatE_N = A_N† A_N + (1 - P_N),
+M_N = D_N GhatE_N^(-1) A_N†.
 ```
 
-Finite experiments and the exact static identity `M_AB E0 = B0` do not fill
-this gap. The open step begins only after the `FS-003` CFC hypothesis has been
-discharged and the finite normalized external inverses have been controlled.
+The retained seed-residual rows give the same lower endpoint `1/2`, so the
+inverse norms are uniformly at most `2`. The finite maps satisfy the exact
+coherent identity
+
+```text
+M_N A_N = D_N.
+```
+
+The strong CFC theorem applied to `t -> t^(-1)` proves convergence of the
+extended external-Gram inverses. Strong convergence of the three factors then
+gives
+
+```text
+M_N y -> ambientPoisson (concreteAnalysisOperator omega) y.
+```
+
+The proof also verifies that Parseval normalization does not alter the
+ambient Poisson map: the two inverse-square-root factors cancel from the
+external pseudoinverse formula.
+
+Registry evidence is:
+
+- `GF-510 GreenFrame.Concrete.concreteEmbeddedFinitePoisson_intertwining`;
+- `GF-511 GreenFrame.Concrete.concreteEmbeddedFinitePoisson_tendsto`.
 
 ## Status summary
 
@@ -131,8 +154,8 @@ discharged and the finite normalized external inverses have been controlled.
 |---|---|---|
 | `ABGF-FS-001` | `KERNEL_CHECKED` | `GF-474`, `GF-475`, `GF-476` |
 | `ABGF-FS-002` | `KERNEL_CHECKED` | `GF-493` |
-| `ABGF-FS-003` | `CONDITIONAL` | `GF-494`, under the explicit common-space CFC inverse-square-root limit |
-| `ABGF-FS-004` | `OPEN` | No theorem IDs; finite Poisson convergence is not constructed in v2 |
+| `ABGF-FS-003` | `KERNEL_CHECKED` | `GF-508`, `GF-509` |
+| `ABGF-FS-004` | `KERNEL_CHECKED` | `GF-510`, `GF-511` |
 
 As everywhere in the repository, the statuses become release evidence only
 through the exact-SHA registry, named axiom report, and release audit.

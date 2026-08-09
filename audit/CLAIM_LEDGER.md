@@ -1,18 +1,18 @@
-# ABGF claim ledger — v2 GF-494 closure
+# ABGF claim ledger — v2.1 GF-511 closure
 
 This ledger maps all 23 primary claims to the contiguous registry `GF-001`
-through `GF-494`. The 20 `KERNEL_CHECKED` rows are release evidence only in
+through `GF-511`. The 22 `KERNEL_CHECKED` rows are release evidence only in
 conjunction with the exact-SHA audit manifest that records successful
 reachability, build, named-axiom and seven-gate checks. The machine-readable
-ledger is byte-anchored by the v2 release contract.
+ledger is byte-anchored by the v2.1 release contract.
 
 The coefficient convention is exact: external = seed + residual + G1,
 bulk = G>=2, and T = ((seed, residual, G1), G>=2). The canonical bulk
 witness is `(base,n)=(2,4)` on `twoFourWitnessState=e4`.
 
-The release partition is exactly 23 = 20 kernel + 1 conditional + 1 open +
-1 future. FS-003 cites the named conditional implication `GF-494`; FS-004
-has no theorem evidence and remains open; only the Weyl row is future.
+The release partition is exactly 23 = 22 kernel + 1 future. The former
+finite-section gaps FS-003 and FS-004 are discharged by `GF-508`--`GF-511`;
+only the Weyl row remains a future layer.
 
 | Paper ID | Exact paper claim | Status | Exact theorem evidence or boundary |
 |---|---|---|---|
@@ -36,6 +36,6 @@ has no theorem evidence and remains open; only the Weyl row is future.
 | `ABGF-BK-002` | The normalized canonical bulk has squared operator norm at least one over four C_F | `KERNEL_CHECKED` | `GF-349 GreenFrame.Concrete.canonicalCarry_normalizedBulk_twoFour_norm_sq_lower`; `GF-350 GreenFrame.Concrete.canonicalCarry_normalizedBulk_operator_norm_sq_lower` |
 | `ABGF-FS-001` | Concrete finite sections T_N have uniform frame bounds one half and C_F | `KERNEL_CHECKED` | `GF-476 GreenFrame.Concrete.stateCoordinateCutoff_range`; `GF-474 GreenFrame.Concrete.concreteEmbeddedFiniteAnalysis_norm_sq_bounds`; `GF-475 GreenFrame.Concrete.concreteFiniteAnalysisOperator_norm_sq_bounds` |
 | `ABGF-FS-002` | The embedded concrete finite sections Q_N T P_N converge strongly to T | `KERNEL_CHECKED` | `GF-493 GreenFrame.Concrete.concreteEmbeddedFiniteAnalysis_tendsto` |
-| `ABGF-FS-003` | The embedded normalized finite analyses V_N converge strongly to the canonical analysis V | `CONDITIONAL` | `GF-494 GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto_of_extendedInverseSqrt_tendsto` For every state f, the common-space CFC inverse square roots extendedFiniteInverseSqrt omega N converge strongly to inverseSqrtFrame (concreteAnalysisOperator omega) on f. The finite extension extendedFiniteFrameOperator omega N is frameOperator (concreteEmbeddedFiniteAnalysis omega N) + (1 - stateCoordinateCutoff N). In this row V_N denotes the common-space map concreteEmbeddedFiniteAnalysis omega N composed with extendedFiniteInverseSqrt omega N; no separate bundled finite-domain identification is asserted. |
-| `ABGF-FS-004` | Finite Poisson operators converge strongly to M_AB | `OPEN` | No theorem IDs. No finite normalized external pseudoinverse or finite Poisson convergence theorem is constructed in v2; the primary source defers this step until after FS-003. |
-| `ABGF-WEYL-001` | A Weyl family is obtained from the Schur complement of the log n generator | `FUTURE_LAYER` | No theorem IDs. Deliberately outside the v2 theorem surface. |
+| `ABGF-FS-003` | The embedded normalized finite analyses V_N converge strongly to the canonical analysis V | `KERNEL_CHECKED` | `GF-508 GreenFrame.Concrete.extendedFiniteInverseSqrt_tendsto`; `GF-509 GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto` |
+| `ABGF-FS-004` | Finite Poisson operators converge strongly to M_AB | `KERNEL_CHECKED` | `GF-510 GreenFrame.Concrete.concreteEmbeddedFinitePoisson_intertwining`; `GF-511 GreenFrame.Concrete.concreteEmbeddedFinitePoisson_tendsto` |
+| `ABGF-WEYL-001` | A Weyl family is obtained from the Schur complement of the log n generator | `FUTURE_LAYER` | No theorem IDs. Deliberately outside the v2.1 theorem surface. |

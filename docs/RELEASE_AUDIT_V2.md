@@ -1,6 +1,6 @@
-# Release audit v2
+# Release audit v2.1
 
-The official v2 evidence is tied to one Git commit and one Git tree.  Counts
+The official v2.1 evidence is tied to one Git commit and one Git tree. Counts
 are discovered from versioned manifests and the repository itself; no legacy
 success total is accepted as a substitute.
 
@@ -8,8 +8,7 @@ success total is accepted as a substitute.
 
 1. Revision identity and reproducibility.
 2. Repository trust, public registry, documentation inventory, and the exact
-   23-claim release boundary: 20 kernel, one named conditional implication,
-   one evidence-free open claim, and one evidence-free future layer.
+   23-claim release boundary: 22 kernel and one evidence-free future layer.
 3. Exact integrity of the 16 preserved research inputs.
 4. Complete public import closure rooted at `GreenFrame.lean`.
 5. Warning-free build of the public root.
@@ -17,7 +16,7 @@ success total is accepted as a substitute.
 7. Cross-consistency of every identity and count above.
 
 The release contract also fixes the exact SHA-256 of the 23-row machine
-ledger, its GF-494 registry count, status summary, coefficient split and
+ledger, its GF-511 registry count, status summary, coefficient split and
 canonical `(base,n)=(2,4)` witness. G2 and G7 independently reject drift in
 those fields. The publisher compares the ledger, theorem-registry and research
 manifest digests from the audited assets with the exact checkout before any
@@ -37,7 +36,7 @@ fixed.
 ## Persistence
 
 Pull-request and main-branch workflows upload a 90-day diagnostic artifact.
-That artifact is not the permanent publication.  The v2 publisher reruns the
+That artifact is not the permanent publication. The v2.1 publisher reruns the
 same gates on the exact main SHA in a read-only job. A separate write-capable
 job receives only the six audited assets, creates a release draft, verifies
 every uploaded byte, creates and peels the exact-target annotated tag whose
@@ -62,7 +61,7 @@ The publisher has two fail-closed entry paths:
 
 - a manual dispatch from `refs/heads/main`, carrying the exact target SHA,
   first parent SHA, and successful `lean-audit.yml` run ID;
-- creation or fast-forward update of `publish-v2.0.0-trigger` so it
+- creation or fast-forward update of `publish-v2.1.0-trigger` so it
   points directly at the exact current `main` SHA, with no marker commit.
 
 For the trigger path, the read-only job derives the target's first parent and

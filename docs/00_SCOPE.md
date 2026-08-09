@@ -1,6 +1,6 @@
 # Scope and trust boundary
 
-This document fixes the permanent scope of the Green Frame Theorem v2
+This document fixes the permanent scope of the Green Frame Theorem v2.1
 formalization. It does not grant evidence status by itself. The authoritative
 release surface is the conjunction of the public Lean import closure, the
 ordered theorem registry, the named axiom report, the claim ledger, and the
@@ -8,24 +8,24 @@ exact-SHA release audit.
 
 ## Audited theorem surface
 
-The v2 registry is contiguous from `GF-001` through `GF-494` and contains 494
+The v2.1 registry is contiguous from `GF-001` through `GF-511` and contains 511
 public theorem declarations. The 23 claims inherited from the primary
 specification have the following exact partition:
 
 | Status | Count | Meaning |
 |---|---:|---|
-| `KERNEL_CHECKED` | 20 | The cited declarations establish the claim at the exact audited release SHA. |
-| `CONDITIONAL` | 1 | A registered implication establishes the conclusion only under its stated, undischarged hypothesis. |
-| `OPEN` | 1 | No theorem evidence is claimed in v2. |
-| `FUTURE_LAYER` | 1 | The proposed construction is deliberately outside the v2 theorem surface. |
+| `KERNEL_CHECKED` | 22 | The cited declarations establish the claim at the exact audited release SHA. |
+| `CONDITIONAL` | 0 | No primary claim remains conditional. |
+| `OPEN` | 0 | No primary claim remains open. |
+| `FUTURE_LAYER` | 1 | The proposed construction is deliberately outside the v2.1 theorem surface. |
 
 Thus the release boundary is exactly
 
 ```text
-23 claims = 20 kernel + 1 conditional + 1 open + 1 future.
+23 claims = 22 kernel + 1 future.
 ```
 
-`ABGF-FS-003` is the conditional row. `ABGF-FS-004` is open. Only
+`ABGF-FS-003` and `ABGF-FS-004` are kernel checked. Only
 `ABGF-WEYL-001` belongs to the future layer.
 
 `KERNEL_CHECKED` means more than the presence of a plausible theorem name. At
@@ -65,14 +65,14 @@ of another:
 |---|---|---|
 | Vertical Green | Multiplicative parent and grandparent stencil, together with its normalized-tower TFVD chart. | The horizontal atlas identity. |
 | Horizontal atlas | Seed plus weighted coordinate cameras, with exact off-base resolution on one base's horizontal subspace. | A second-difference Green estimate. |
-| Static Poisson | Bounded reconstruction of the normalized coherent bulk from compatible normalized external coefficients. | Finite-Poisson convergence or a Weyl family. |
+| Static Poisson | Bounded reconstruction of the normalized coherent bulk from compatible normalized external coefficients, together with its finite-section strong limit. | A Weyl family. |
 
 The finite-section layer approximates the already constructed analysis map in
 a common ambient space. It does not merge these three mathematical roles.
 
 ## What v2 establishes
 
-The 20 kernel rows cover:
+The 22 kernel rows cover:
 
 - finite active support and the canonical all-base partition of unity;
 - the depth-one activity share and the elementary horizontal atlas;
@@ -83,28 +83,27 @@ The 20 kernel rows cover:
 - the exact static Poisson intertwining and closed coherent graph;
 - a quantitative nonzero normalized bulk witnessed at `(2,4)` on `e4`;
 - literal finite sections with uniform bounds and strong convergence of
-  `Q_N T P_N` to `T`.
+  `Q_N T P_N` to `T`;
+- strong convergence of the normalized Parseval analyses and of the
+  common-space finite Poisson operators.
 
 The exact declaration map is maintained in `audit/claim-ledger.json` and
 `audit/CLAIM_LEDGER.md`; these overview documents do not replace that map.
 
 ## Explicit boundaries
 
-V2 does not claim:
+V2.1 does not claim:
 
-- an unconditional proof that the normalized finite analyses converge;
-- construction or strong convergence of finite Poisson operators;
 - a Weyl or Schur-complement family for the `log n` generator;
 - an infinite self-adjoint height operator or a maximal-extension theorem;
 - a zero theorem, special-function identity, analytic continuation,
   functional equation, or primality result;
 - optimal frame, external, bulk, or Poisson constants.
 
-For `ABGF-FS-003`, v2 registers a conditional implication whose missing input
-is the strong limit of common-space CFC inverse square roots. For
-`ABGF-FS-004`, there are no theorem IDs. Static Poisson reconstruction must not
-be cited as evidence for either finite-Poisson convergence or the future Weyl
-layer.
+The common-space CFC inverse-square-root limit is discharged by `GF-508`, the
+normalized analysis limit by `GF-509`, and finite-Poisson intertwining and
+strong convergence by `GF-510` and `GF-511`. None of these results constructs
+the future Weyl layer.
 
 ## Source and evidence boundary
 
@@ -113,4 +112,4 @@ paper arguments, finite experiments, and the route by which the formalization
 was designed. They are not Lean premises and do not promote a claim to kernel
 status. Likewise, a successful audit from a different commit, a historical
 release artifact, or a matching numerical experiment is not evidence for the
-v2 release SHA.
+v2.1 release SHA.

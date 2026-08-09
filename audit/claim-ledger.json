@@ -1,12 +1,10 @@
 {
   "schema": "org.green-frame.claim-ledger/v2",
-  "release": "2.0.0",
-  "registry_count": 494,
+  "release": "2.1.0",
+  "registry_count": 511,
   "count": 23,
   "status_counts": {
-    "KERNEL_CHECKED": 20,
-    "CONDITIONAL": 1,
-    "OPEN": 1,
+    "KERNEL_CHECKED": 22,
     "FUTURE_LAYER": 1
   },
   "coefficient_split": {
@@ -222,18 +220,20 @@
     {
       "id": "ABGF-FS-003",
       "claim": "The embedded normalized finite analyses V_N converge strongly to the canonical analysis V",
-      "status": "CONDITIONAL",
+      "status": "KERNEL_CHECKED",
       "theorem_ids": [
-        "GF-494"
-      ],
-      "conditions": "For every state f, the common-space CFC inverse square roots extendedFiniteInverseSqrt omega N converge strongly to inverseSqrtFrame (concreteAnalysisOperator omega) on f. The finite extension extendedFiniteFrameOperator omega N is frameOperator (concreteEmbeddedFiniteAnalysis omega N) + (1 - stateCoordinateCutoff N). In this row V_N denotes the common-space map concreteEmbeddedFiniteAnalysis omega N composed with extendedFiniteInverseSqrt omega N; no separate bundled finite-domain identification is asserted."
+        "GF-508",
+        "GF-509"
+      ]
     },
     {
       "id": "ABGF-FS-004",
       "claim": "Finite Poisson operators converge strongly to M_AB",
-      "status": "OPEN",
-      "theorem_ids": [],
-      "reason": "No finite normalized external pseudoinverse or finite Poisson convergence theorem is constructed in v2; the primary source defers this step until after FS-003."
+      "status": "KERNEL_CHECKED",
+      "theorem_ids": [
+        "GF-510",
+        "GF-511"
+      ]
     },
     {
       "id": "ABGF-WEYL-001",

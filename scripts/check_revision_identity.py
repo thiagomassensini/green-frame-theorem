@@ -179,7 +179,7 @@ def main() -> int:
         event_name = os.environ.get("GITHUB_EVENT_NAME", "")
         expected_refs = {
             "workflow_dispatch": "refs/heads/main",
-            "push": "refs/heads/publish-v2.0.0-trigger",
+            "push": f"refs/heads/publish-v{release['version']}-trigger",
         }
         wanted_ref = expected_refs.get(event_name)
         if wanted_ref is None:

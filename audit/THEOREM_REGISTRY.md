@@ -1,6 +1,6 @@
 # Theorem Registry
 
-The registry contains exactly **494** named Lean theorems reachable from `GreenFrame.lean`.
+The registry contains exactly **511** named Lean theorems reachable from `GreenFrame.lean`.
 
 | ID | Declaration | Source |
 |---|---|---|
@@ -497,4 +497,21 @@ The registry contains exactly **494** named Lean theorems reachable from `GreenF
 | `GF-491` | `GreenFrame.Concrete.concreteCoefficientCutoff_tendsto` | `GreenFrame/Concrete/Finite/ConcreteCoordinateCutoffLimits.lean:79` |
 | `GF-492` | `GreenFrame.Concrete.embeddedAnalysisSection_tendsto` | `GreenFrame/Concrete/Finite/StrongAnalysisLimit.lean:20` |
 | `GF-493` | `GreenFrame.Concrete.concreteEmbeddedFiniteAnalysis_tendsto` | `GreenFrame/Concrete/Finite/ConcreteStrongAnalysisLimit.lean:21` |
-| `GF-494` | `GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto_of_extendedInverseSqrt_tendsto` | `GreenFrame/Concrete/Finite/ConditionalParsevalLimit.lean:50` |
+| `GF-494` | `GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto_of_extendedInverseSqrt_tendsto` | `GreenFrame/Concrete/Finite/ConditionalParsevalLimit.lean:348` |
+| `GF-495` | `GreenFrame.Concrete.l2CoordinateMask_isSelfAdjoint` | `GreenFrame/Concrete/Finite/L2CoordinateMask.lean:107` |
+| `GF-496` | `GreenFrame.Concrete.l2ProductMap_isSelfAdjoint` | `GreenFrame/Concrete/Finite/L2ProductCutoff.lean:64` |
+| `GF-497` | `GreenFrame.Concrete.stateCoordinateCutoff_isSelfAdjoint` | `GreenFrame/Concrete/Finite/ConcreteCoordinateCutoffMaps.lean:93` |
+| `GF-498` | `GreenFrame.Concrete.concreteCoefficientCutoff_isSelfAdjoint` | `GreenFrame/Concrete/Finite/ConcreteCoordinateCutoffMaps.lean:123` |
+| `GF-499` | `GreenFrame.Concrete.stateCoordinateCutoff_adjoint` | `GreenFrame/Concrete/Finite/ConcreteCoordinateCutoffMaps.lean:130` |
+| `GF-500` | `GreenFrame.Concrete.concreteCoefficientCutoff_adjoint` | `GreenFrame/Concrete/Finite/ConcreteCoordinateCutoffMaps.lean:135` |
+| `GF-501` | `GreenFrame.Concrete.stateCoordinateCutoff_complement_idempotent` | `GreenFrame/Concrete/Finite/ConcreteCoordinateCutoffMaps.lean:140` |
+| `GF-502` | `GreenFrame.Concrete.stateCoordinateCutoff_pythagorean` | `GreenFrame/Concrete/Finite/ConcreteCoordinateCutoffMaps.lean:174` |
+| `GF-503` | `GreenFrame.Concrete.stateCoordinateCutoff_complement_re_inner` | `GreenFrame/Concrete/Finite/ConcreteCoordinateCutoffMaps.lean:191` |
+| `GF-504` | `GreenFrame.Concrete.strong_comp_tendsto` | `GreenFrame/Concrete/Finite/StrongFunctionalCalculus.lean:26` |
+| `GF-505` | `GreenFrame.Concrete.cfc_strong_tendsto_of_common_bounds` | `GreenFrame/Concrete/Finite/StrongFunctionalCalculus.lean:137` |
+| `GF-506` | `GreenFrame.Concrete.concreteEmbeddedFiniteAnalysis_norm_le` | `GreenFrame/Concrete/Finite/ConditionalParsevalLimit.lean:51` |
+| `GF-507` | `GreenFrame.Concrete.concreteEmbeddedFiniteAnalysis_adjoint_tendsto` | `GreenFrame/Concrete/Finite/ConditionalParsevalLimit.lean:86` |
+| `GF-508` | `GreenFrame.Concrete.extendedFiniteInverseSqrt_tendsto` | `GreenFrame/Concrete/Finite/ConditionalParsevalLimit.lean:300` |
+| `GF-509` | `GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto` | `GreenFrame/Concrete/Finite/ConditionalParsevalLimit.lean:405` |
+| `GF-510` | `GreenFrame.Concrete.concreteEmbeddedFinitePoisson_intertwining` | `GreenFrame/Concrete/Finite/FinitePoissonLimit.lean:692` |
+| `GF-511` | `GreenFrame.Concrete.concreteEmbeddedFinitePoisson_tendsto` | `GreenFrame/Concrete/Finite/FinitePoissonLimit.lean:790` |

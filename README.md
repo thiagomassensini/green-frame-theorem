@@ -1,6 +1,6 @@
 # Green Frame Theorem
 
-> v2.0.0 evidence is bound to the exact commit, tree and successful seven-gate
+> v2.1.0 evidence is bound to the exact commit, tree and successful seven-gate
 > runs recorded in the release audit manifest. Earlier green checkpoints are
 > not release evidence.
 
@@ -23,14 +23,12 @@ The authoritative release scope is the conjunction of:
 - `audit/claim-ledger.json` and `audit/CLAIM_LEDGER.md`, which map every paper
   claim to exact Lean evidence or to an explicit boundary status.
 
-## v2 claim surface
+## v2.1 claim surface
 
-The final release contract is 23 = 20 + 1 + 1 + 1:
+The final release contract is 23 = 22 + 1:
 
-- 20 exact concrete claims target `KERNEL_CHECKED`;
-- normalized finite-section convergence is `CONDITIONAL` on one named
-  common-space inverse-square-root CFC limit;
-- finite Poisson convergence is `OPEN` and has no theorem evidence;
+- 22 exact concrete claims target `KERNEL_CHECKED`, including the normalized
+  finite-section and finite-Poisson strong limits;
 - the Weyl/Schur layer is `FUTURE_LAYER`.
 
 No claim receives a kernel status until all cited qualified declarations and
@@ -81,7 +79,7 @@ The canonical bulk witness is `(base,n)=(2,4)` on `e4`, which lies in `G>=2`.
 It yields `||B0||^2 >= 1/(4 C_F)`. The depth-one `(2,2)` witness is not evidence
 for a bulk claim.
 
-## Finite sections and their boundary
+## Finite sections, Parseval and Poisson limits
 
 The finite maps are literal common-space sections
 
@@ -93,16 +91,25 @@ where the masks retain both `n<=N` and `base<=N`. Their ranges are finite, the
 frame bounds are uniform in `N`, and `T_N f -> T f` is the exact `FS-002`
 theorem.
 
-For `FS-003`, v2 records only a named conditional implication: if the CFC
-inverse square roots of the common-space extended finite frame operators
-converge strongly, then the embedded normalized analyses converge strongly to
-the canonical analysis. Here the finite normalized map is definitionally the
-common-space composition `S_N R_N`; v2 does not also claim an identification
-with a separately bundled finite-domain operator. That CFC hypothesis is not
-discharged in v2.
+For `FS-003`, the common-space operators
 
-`FS-004` remains `OPEN`: the repository does not claim strong convergence of
-finite Poisson operators. The Weyl family remains a future spectral layer.
+```text
+Fhat_N = S_N† S_N + (1 - P_N),
+V_N = S_N Fhat_N^(-1/2)
+```
+
+share the spectral lower endpoint `1/2`. Weierstrass polynomial approximation
+for the real continuous functional calculus proves `V_N f -> V f` strongly.
+
+For `FS-004`, if `A_N` and `D_N` are the external and bulk components of
+`S_N`, then
+
+```text
+M_N = D_N (A_N† A_N + 1 - P_N)^(-1) A_N†.
+```
+
+The kernel proves both `M_N A_N = D_N` and strong convergence `M_N y -> M_AB
+y`. The Weyl family remains a future spectral layer.
 
 ## Reproduce the exact release evidence
 
@@ -120,10 +127,11 @@ forbidden trust escapes and enforces the foundational allowlist
 Research Markdown and Python laboratories are provenance, not kernel premises.
 The project does not infer a zero theorem, a special-function identity, a
 functional equation, a primality result, an infinite self-adjoint height
-operator, finite-Poisson convergence or a Weyl family.
+operator or a Weyl family.
 
 ## Citation and history
 
-Citation metadata is in `CITATION.cff` and `.zenodo.json`. Tag `v1.0.0` remains
-unchanged as historical material. Release `v2.0.0` is evidence only for the
-exact commit, tree and Actions runs recorded in its audit manifest.
+Citation metadata is in `CITATION.cff` and `.zenodo.json`. Tags `v1.0.0` and
+`v2.0.0` remain unchanged as historical material. Release `v2.1.0` is
+evidence only for the exact commit, tree and Actions runs recorded in its
+audit manifest.
