@@ -1,10 +1,10 @@
 {
   "schema": "org.green-frame.claim-ledger/v2",
-  "release": "2.1.0",
-  "registry_count": 511,
-  "count": 23,
+  "release": "2.2.0",
+  "registry_count": 545,
+  "count": 27,
   "status_counts": {
-    "KERNEL_CHECKED": 22,
+    "KERNEL_CHECKED": 26,
     "FUTURE_LAYER": 1
   },
   "coefficient_split": {
@@ -233,6 +233,64 @@
       "theorem_ids": [
         "GF-510",
         "GF-511"
+      ]
+    },
+    {
+      "id": "ABGF-VN-001",
+      "claim": "Positive-definite quadratic measurement families and positive score powers preserve the zero set of a fixed raw resultant",
+      "status": "KERNEL_CHECKED",
+      "theorem_ids": [
+        "GF-512",
+        "GF-513",
+        "GF-514"
+      ]
+    },
+    {
+      "id": "ABGF-VN-002",
+      "claim": "Finite real positional stencils satisfy partial_time R equals i partial_sigma R with Jacobian determinant equal to transverse quadratic energy and an exact first-order energy split and every zero with nonzero complex derivative is locally isolated",
+      "status": "KERNEL_CHECKED",
+      "theorem_ids": [
+        "GF-515",
+        "GF-516",
+        "GF-517",
+        "GF-519",
+        "GF-520",
+        "GF-521",
+        "GF-524",
+        "GF-526",
+        "GF-527",
+        "GF-528",
+        "GF-538",
+        "GF-539",
+        "GF-540",
+        "GF-541",
+        "GF-542",
+        "GF-543",
+        "GF-544",
+        "GF-545"
+      ]
+    },
+    {
+      "id": "ABGF-VN-003",
+      "claim": "For base greater than one and positive depth weighted q-power energy matches carry mass exactly when q sigma minus eta equals one and the fixed quadratic unweighted specialization selects sigma equals one half",
+      "status": "KERNEL_CHECKED",
+      "theorem_ids": [
+        "GF-529",
+        "GF-530",
+        "GF-531",
+        "GF-532",
+        "GF-533",
+        "GF-534",
+        "GF-535",
+        "GF-536"
+      ]
+    },
+    {
+      "id": "ABGF-VN-004",
+      "claim": "The q-dual finite readout at q equals two is exactly the original linear sum",
+      "status": "KERNEL_CHECKED",
+      "theorem_ids": [
+        "GF-537"
       ]
     },
     {

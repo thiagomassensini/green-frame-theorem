@@ -119,4 +119,4 @@ witness. A depth-one event such as `(2,2)` cannot witness a `G>=2` claim.
 
 The qualified declaration names and authoritative statuses are recorded in
 the claim ledger. The GF numbers above are coordinates in the fixed
-`GF-001`--`GF-511` v2.1 registry, not substitutes for the exact-SHA audit.
+`GF-001`--`GF-545` v2.2 registry, not substitutes for the exact-SHA audit.

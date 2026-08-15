@@ -6,8 +6,8 @@ authors:
   - family-names: Motta
     given-names: Thiago
 repository-code: "https://github.com/thiagomassensini/green-frame-theorem"
-version: 2.1.0
-date-released: 2026-08-09
+version: 2.2.0
+date-released: 2026-08-14
 license: MIT
 keywords:
   - Lean 4
@@ -15,3 +15,5 @@ keywords:
   - discrete Green operator
   - carry geometry
   - Poisson reconstruction
+  - variable quadratic norm
+  - positional sigma rigidity

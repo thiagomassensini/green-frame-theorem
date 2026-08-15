@@ -119,5 +119,5 @@ theorem evidence and claim-ledger mapping.
 The preserved Python laboratories may compare finite spectra, test candidate
 constants, and guide stronger conjectures. Such computations remain
 provenance and regression evidence. They cannot replace an infinite `l2`
-bound or alter the 22-kernel/1-future release partition. The `FS-003` CFC
-hypothesis and `FS-004` are kernel checked in v2.1.
+bound or alter the 26-kernel/1-future release partition. The `FS-003` CFC
+hypothesis and `FS-004` remain kernel checked in v2.2.

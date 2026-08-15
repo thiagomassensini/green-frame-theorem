@@ -1,6 +1,6 @@
 # Scope and trust boundary
 
-This document fixes the permanent scope of the Green Frame Theorem v2.1
+This document fixes the permanent scope of the Green Frame Theorem v2.2
 formalization. It does not grant evidence status by itself. The authoritative
 release surface is the conjunction of the public Lean import closure, the
 ordered theorem registry, the named axiom report, the claim ledger, and the
@@ -8,25 +8,25 @@ exact-SHA release audit.
 
 ## Audited theorem surface
 
-The v2.1 registry is contiguous from `GF-001` through `GF-511` and contains 511
-public theorem declarations. The 23 claims inherited from the primary
-specification have the following exact partition:
+The v2.2 registry is contiguous from `GF-001` through `GF-545` and contains 545
+public theorem declarations. The 27 contracted claims have the following exact
+partition:
 
 | Status | Count | Meaning |
 |---|---:|---|
-| `KERNEL_CHECKED` | 22 | The cited declarations establish the claim at the exact audited release SHA. |
+| `KERNEL_CHECKED` | 26 | The cited declarations establish the claim at the exact audited release SHA. |
 | `CONDITIONAL` | 0 | No primary claim remains conditional. |
 | `OPEN` | 0 | No primary claim remains open. |
-| `FUTURE_LAYER` | 1 | The proposed construction is deliberately outside the v2.1 theorem surface. |
+| `FUTURE_LAYER` | 1 | The proposed construction is deliberately outside the v2.2 theorem surface. |
 
 Thus the release boundary is exactly
 
 ```text
-23 claims = 22 kernel + 1 future.
+27 claims = 26 kernel + 1 future.
 ```
 
-`ABGF-FS-003` and `ABGF-FS-004` are kernel checked. Only
-`ABGF-WEYL-001` belongs to the future layer.
+`ABGF-FS-003`, `ABGF-FS-004`, and `ABGF-VN-001` through `ABGF-VN-004`
+are kernel checked. Only `ABGF-WEYL-001` belongs to the future layer.
 
 `KERNEL_CHECKED` means more than the presence of a plausible theorem name. At
 the release SHA, each cited qualified declaration must be reachable from the
@@ -66,13 +66,14 @@ of another:
 | Vertical Green | Multiplicative parent and grandparent stencil, together with its normalized-tower TFVD chart. | The horizontal atlas identity. |
 | Horizontal atlas | Seed plus weighted coordinate cameras, with exact off-base resolution on one base's horizontal subspace. | A second-difference Green estimate. |
 | Static Poisson | Bounded reconstruction of the normalized coherent bulk from compatible normalized external coefficients, together with its finite-section strong limit. | A Weyl family. |
+| Variable norm and sigma | Zero invariance under positive quadratic measurement, exact sigma/time derivatives for finite real positional stencils, transverse Jacobian energy, and the compatibility surface `q*sigma-eta=1`. | A zero-existence theorem or a new Weyl operator. |
 
 The finite-section layer approximates the already constructed analysis map in
 a common ambient space. It does not merge these three mathematical roles.
 
 ## What v2 establishes
 
-The 22 kernel rows cover:
+The 26 kernel rows cover:
 
 - finite active support and the canonical all-base partition of unity;
 - the depth-one activity share and the elementary horizontal atlas;
@@ -85,19 +86,26 @@ The 22 kernel rows cover:
 - literal finite sections with uniform bounds and strong convergence of
   `Q_N T P_N` to `T`;
 - strong convergence of the normalized Parseval analyses and of the
-  common-space finite Poisson operators.
+  common-space finite Poisson operators;
+- positive-definite measurement invariance of raw zeros, exact positional
+  sigma/time derivative geometry, the transverse first-order energy split,
+  local isolation of a nondegenerate finite-stencil zero, and weighted power
+  compatibility with carry mass.
 
 The exact declaration map is maintained in `audit/claim-ledger.json` and
 `audit/CLAIM_LEDGER.md`; these overview documents do not replace that map.
 
 ## Explicit boundaries
 
-V2.1 does not claim:
+V2.2 does not claim:
 
 - a Weyl or Schur-complement family for the `log n` generator;
 - an infinite self-adjoint height operator or a maximal-extension theorem;
-- a zero theorem, special-function identity, analytic continuation,
-  functional equation, or primality result;
+- existence or location of zeros of a named special function, a
+  special-function identity, analytic continuation, functional equation, or
+  primality result;
+- the numerical C2 root table, explicit Taylor remainder estimates, or an
+  infinite-limit theorem for the q-dual readout;
 - optimal frame, external, bulk, or Poisson constants.
 
 The common-space CFC inverse-square-root limit is discharged by `GF-508`, the
@@ -112,4 +120,4 @@ paper arguments, finite experiments, and the route by which the formalization
 was designed. They are not Lean premises and do not promote a claim to kernel
 status. Likewise, a successful audit from a different commit, a historical
 release artifact, or a matching numerical experiment is not evidence for the
-v2.1 release SHA.
+v2.2 release SHA.

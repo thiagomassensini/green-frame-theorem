@@ -10,6 +10,7 @@ All digests are SHA-256 of the exact uploaded bytes.
 | `TEOREMA_DA_PONTE_ORTOGONAL_CARRY_FASE_MEMORIA_COMPLETA_2026-08-01.md` | `3efb870f74851795030717f1615317300f2ea4c24dd29bdf7fe3b63353914e31` |
 | `C2_GREEN_TFVD_RETORNO_DE_BORDO.md` | `83312aaeca9d65a481934b9bb1dce20763d84eac004c52e36b4a93d3d0ec1b96` |
 | `CAMERA_COMPLETENESS_AUDIT.md` | `22dec5b46918a852379bd0f20f75afadb3a8f049c26ef5c42f25e4f39780b81c` |
+| `INVESTIGACAO_NORMA_VARIAVEL_E_SIGMA.md` | `45821d4bb65aabf3d03271d4bff7248b3284efb2e99b8186c374b1f5d54dd5b6` |
 | `native_carry_all_bases_uniform_endpoint_bound_lab.py` | `165c6acf1c2aeec1efcc12c4296df75000900da8fd7b884b3a18c10cccee5d9d` |
 | `native_carry_quadratic_weighted_green_atlas_lab.py` | `feeb57037b592584c9520d1e3563eb0fc0270a7f033fcb0762e8e4c5a2d1157c` |
 | `native_carry_explicit_boundary_relation_lab.py` | `9e02f41bb15b5b72deb0727102279870d02a155c524ab65cc8bc065e93ca2298` |

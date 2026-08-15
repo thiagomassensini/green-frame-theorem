@@ -1,6 +1,6 @@
 {
   "schema": "org.green-frame.theorem-registry/v1",
-  "count": 511,
+  "count": 545,
   "theorems": [
     {
       "id": "GF-001",
@@ -2556,6 +2556,176 @@
       "id": "GF-511",
       "name": "concreteEmbeddedFinitePoisson_tendsto",
       "qualified": "GreenFrame.Concrete.concreteEmbeddedFinitePoisson_tendsto"
+    },
+    {
+      "id": "GF-512",
+      "name": "quadraticMeasurement_eq_zero_iff",
+      "qualified": "GreenFrame.VariableNormSigma.quadraticMeasurement_eq_zero_iff"
+    },
+    {
+      "id": "GF-513",
+      "name": "positiveDefiniteMeasurementFamily_zero_iff",
+      "qualified": "GreenFrame.VariableNormSigma.positiveDefiniteMeasurementFamily_zero_iff"
+    },
+    {
+      "id": "GF-514",
+      "name": "powerScoreNumerator_eq_zero_iff",
+      "qualified": "GreenFrame.VariableNormSigma.powerScoreNumerator_eq_zero_iff"
+    },
+    {
+      "id": "GF-515",
+      "name": "variableSigmaNativeState_eq_trigonometric",
+      "qualified": "GreenFrame.VariableNormSigma.variableSigmaNativeState_eq_trigonometric"
+    },
+    {
+      "id": "GF-516",
+      "name": "hasDerivAt_variableSigmaNativeState_sigma",
+      "qualified": "GreenFrame.VariableNormSigma.hasDerivAt_variableSigmaNativeState_sigma"
+    },
+    {
+      "id": "GF-517",
+      "name": "hasDerivAt_variableSigmaNativeState_time",
+      "qualified": "GreenFrame.VariableNormSigma.hasDerivAt_variableSigmaNativeState_time"
+    },
+    {
+      "id": "GF-518",
+      "name": "variableSigmaNativeState_timeDerivative_eq_I_mul_sigmaDerivative",
+      "qualified": "GreenFrame.VariableNormSigma.variableSigmaNativeState_timeDerivative_eq_I_mul_sigmaDerivative"
+    },
+    {
+      "id": "GF-519",
+      "name": "hasDerivAt_resultant_sigma",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.hasDerivAt_resultant_sigma"
+    },
+    {
+      "id": "GF-520",
+      "name": "hasDerivAt_resultant_time",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.hasDerivAt_resultant_time"
+    },
+    {
+      "id": "GF-521",
+      "name": "timeDerivative_eq_I_mul_sigmaDerivative",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.timeDerivative_eq_I_mul_sigmaDerivative"
+    },
+    {
+      "id": "GF-522",
+      "name": "unpackComplex_I_mul",
+      "qualified": "GreenFrame.VariableNormSigma.unpackComplex_I_mul"
+    },
+    {
+      "id": "GF-523",
+      "name": "planeDet_self_quarterTurn",
+      "qualified": "GreenFrame.VariableNormSigma.planeDet_self_quarterTurn"
+    },
+    {
+      "id": "GF-524",
+      "name": "jacobianDeterminant_eq_energy",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.jacobianDeterminant_eq_energy"
+    },
+    {
+      "id": "GF-525",
+      "name": "planeEnergy_pos_iff",
+      "qualified": "GreenFrame.VariableNormSigma.planeEnergy_pos_iff"
+    },
+    {
+      "id": "GF-526",
+      "name": "jacobianDeterminant_pos",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.jacobianDeterminant_pos"
+    },
+    {
+      "id": "GF-527",
+      "name": "linearizedTransverseEnergy",
+      "qualified": "GreenFrame.VariableNormSigma.linearizedTransverseEnergy"
+    },
+    {
+      "id": "GF-528",
+      "name": "linearizedTransverseEnergy_minimized_at_zero_timeShift",
+      "qualified": "GreenFrame.VariableNormSigma.linearizedTransverseEnergy_minimized_at_zero_timeShift"
+    },
+    {
+      "id": "GF-529",
+      "name": "weightedPowerEnergy_eq_closedForm",
+      "qualified": "GreenFrame.VariableNormSigma.weightedPowerEnergy_eq_closedForm"
+    },
+    {
+      "id": "GF-530",
+      "name": "weightedPowerEnergy_eq_carryMassAtDepth_iff",
+      "qualified": "GreenFrame.VariableNormSigma.weightedPowerEnergy_eq_carryMassAtDepth_iff"
+    },
+    {
+      "id": "GF-531",
+      "name": "compatibilityDefect_eq_zero_iff",
+      "qualified": "GreenFrame.VariableNormSigma.compatibilityDefect_eq_zero_iff"
+    },
+    {
+      "id": "GF-532",
+      "name": "canonicalCompatibility_iff",
+      "qualified": "GreenFrame.VariableNormSigma.canonicalCompatibility_iff"
+    },
+    {
+      "id": "GF-533",
+      "name": "neutralWeightCompatibility_iff",
+      "qualified": "GreenFrame.VariableNormSigma.neutralWeightCompatibility_iff"
+    },
+    {
+      "id": "GF-534",
+      "name": "quadraticWeightCompatibility_iff",
+      "qualified": "GreenFrame.VariableNormSigma.quadraticWeightCompatibility_iff"
+    },
+    {
+      "id": "GF-535",
+      "name": "adaptivePowerCompatibility",
+      "qualified": "GreenFrame.VariableNormSigma.adaptivePowerCompatibility"
+    },
+    {
+      "id": "GF-536",
+      "name": "adaptiveWeightCompatibility",
+      "qualified": "GreenFrame.VariableNormSigma.adaptiveWeightCompatibility"
+    },
+    {
+      "id": "GF-537",
+      "name": "qDualReadout_two",
+      "qualified": "GreenFrame.VariableNormSigma.qDualReadout_two"
+    },
+    {
+      "id": "GF-538",
+      "name": "hasStrictDerivAt_variableSigmaNativeStateComplex",
+      "qualified": "GreenFrame.VariableNormSigma.hasStrictDerivAt_variableSigmaNativeStateComplex"
+    },
+    {
+      "id": "GF-539",
+      "name": "variableSigmaNativeStateComplex_at_real_parameters",
+      "qualified": "GreenFrame.VariableNormSigma.variableSigmaNativeStateComplex_at_real_parameters"
+    },
+    {
+      "id": "GF-540",
+      "name": "hasStrictDerivAt_complexResultant",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.hasStrictDerivAt_complexResultant"
+    },
+    {
+      "id": "GF-541",
+      "name": "complexResultant_at_real_parameters",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_at_real_parameters"
+    },
+    {
+      "id": "GF-542",
+      "name": "complexDerivative_at_real_parameters",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.complexDerivative_at_real_parameters"
+    },
+    {
+      "id": "GF-543",
+      "name": "complexResultant_locally_injective",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_locally_injective"
+    },
+    {
+      "id": "GF-544",
+      "name": "complexResultant_zero_isolated",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_zero_isolated"
+    },
+    {
+      "id": "GF-545",
+      "name": "resultant_zero_isolated_at_real_parameters",
+      "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.resultant_zero_isolated_at_real_parameters"
     }
   ]
 }

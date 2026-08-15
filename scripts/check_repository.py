@@ -169,7 +169,7 @@ def main() -> int:
     if claim_ledger.get("release") != contract["release"]["version"]:
         die("claim ledger release differs from the release contract")
     if claim_ledger.get("count") != len(claims) or claim_ids != expected_claim_ids:
-        die("claim ledger count/order differs from the 23-claim release contract")
+        die("claim ledger count/order differs from the release contract")
     if len(claim_ids) != len(set(claim_ids)):
         die("duplicate paper claim ID in claim ledger")
 
@@ -258,7 +258,7 @@ def main() -> int:
     markdown_rows = list(CLAIM_ROW.finditer(claim_markdown))
     markdown_claim_ids = [match.group("id") for match in markdown_rows]
     if markdown_claim_ids != expected_claim_ids:
-        die("CLAIM_LEDGER.md table does not list the exact 23 claims in contract order")
+        die("CLAIM_LEDGER.md table does not list the exact claims in contract order")
     for claim, row in zip(claims, markdown_rows, strict=True):
         body = row.group("body")
         if claim["claim"] not in body:

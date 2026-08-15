@@ -1,18 +1,19 @@
-# ABGF claim ledger — v2.1 GF-511 closure
+# ABGF claim ledger — v2.2 GF-545 closure
 
-This ledger maps all 23 primary claims to the contiguous registry `GF-001`
-through `GF-511`. The 22 `KERNEL_CHECKED` rows are release evidence only in
+This ledger maps all 27 primary claims to the contiguous registry `GF-001`
+through `GF-545`. The 26 `KERNEL_CHECKED` rows are release evidence only in
 conjunction with the exact-SHA audit manifest that records successful
 reachability, build, named-axiom and seven-gate checks. The machine-readable
-ledger is byte-anchored by the v2.1 release contract.
+ledger is byte-anchored by the v2.2 release contract.
 
 The coefficient convention is exact: external = seed + residual + G1,
 bulk = G>=2, and T = ((seed, residual, G1), G>=2). The canonical bulk
 witness is `(base,n)=(2,4)` on `twoFourWitnessState=e4`.
 
-The release partition is exactly 23 = 22 kernel + 1 future. The former
+The release partition is exactly 27 = 26 kernel + 1 future. The former
 finite-section gaps FS-003 and FS-004 are discharged by `GF-508`--`GF-511`;
-only the Weyl row remains a future layer.
+the variable-norm investigation is discharged by `GF-512`--`GF-545`; only the
+Weyl row remains a future layer.
 
 | Paper ID | Exact paper claim | Status | Exact theorem evidence or boundary |
 |---|---|---|---|
@@ -38,4 +39,8 @@ only the Weyl row remains a future layer.
 | `ABGF-FS-002` | The embedded concrete finite sections Q_N T P_N converge strongly to T | `KERNEL_CHECKED` | `GF-493 GreenFrame.Concrete.concreteEmbeddedFiniteAnalysis_tendsto` |
 | `ABGF-FS-003` | The embedded normalized finite analyses V_N converge strongly to the canonical analysis V | `KERNEL_CHECKED` | `GF-508 GreenFrame.Concrete.extendedFiniteInverseSqrt_tendsto`; `GF-509 GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto` |
 | `ABGF-FS-004` | Finite Poisson operators converge strongly to M_AB | `KERNEL_CHECKED` | `GF-510 GreenFrame.Concrete.concreteEmbeddedFinitePoisson_intertwining`; `GF-511 GreenFrame.Concrete.concreteEmbeddedFinitePoisson_tendsto` |
-| `ABGF-WEYL-001` | A Weyl family is obtained from the Schur complement of the log n generator | `FUTURE_LAYER` | No theorem IDs. Deliberately outside the v2.1 theorem surface. |
+| `ABGF-VN-001` | Positive-definite quadratic measurement families and positive score powers preserve the zero set of a fixed raw resultant | `KERNEL_CHECKED` | `GF-512 GreenFrame.VariableNormSigma.quadraticMeasurement_eq_zero_iff`; `GF-513 GreenFrame.VariableNormSigma.positiveDefiniteMeasurementFamily_zero_iff`; `GF-514 GreenFrame.VariableNormSigma.powerScoreNumerator_eq_zero_iff` |
+| `ABGF-VN-002` | Finite real positional stencils satisfy partial_time R equals i partial_sigma R with Jacobian determinant equal to transverse quadratic energy and an exact first-order energy split and every zero with nonzero complex derivative is locally isolated | `KERNEL_CHECKED` | `GF-515 GreenFrame.VariableNormSigma.variableSigmaNativeState_eq_trigonometric`; `GF-516 GreenFrame.VariableNormSigma.hasDerivAt_variableSigmaNativeState_sigma`; `GF-517 GreenFrame.VariableNormSigma.hasDerivAt_variableSigmaNativeState_time`; `GF-519 GreenFrame.VariableNormSigma.FinitePositionalStencil.hasDerivAt_resultant_sigma`; `GF-520 GreenFrame.VariableNormSigma.FinitePositionalStencil.hasDerivAt_resultant_time`; `GF-521 GreenFrame.VariableNormSigma.FinitePositionalStencil.timeDerivative_eq_I_mul_sigmaDerivative`; `GF-524 GreenFrame.VariableNormSigma.FinitePositionalStencil.jacobianDeterminant_eq_energy`; `GF-526 GreenFrame.VariableNormSigma.FinitePositionalStencil.jacobianDeterminant_pos`; `GF-527 GreenFrame.VariableNormSigma.linearizedTransverseEnergy`; `GF-528 GreenFrame.VariableNormSigma.linearizedTransverseEnergy_minimized_at_zero_timeShift`; `GF-538 GreenFrame.VariableNormSigma.hasStrictDerivAt_variableSigmaNativeStateComplex`; `GF-539 GreenFrame.VariableNormSigma.variableSigmaNativeStateComplex_at_real_parameters`; `GF-540 GreenFrame.VariableNormSigma.FinitePositionalStencil.hasStrictDerivAt_complexResultant`; `GF-541 GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_at_real_parameters`; `GF-542 GreenFrame.VariableNormSigma.FinitePositionalStencil.complexDerivative_at_real_parameters`; `GF-543 GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_locally_injective`; `GF-544 GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_zero_isolated`; `GF-545 GreenFrame.VariableNormSigma.FinitePositionalStencil.resultant_zero_isolated_at_real_parameters` |
+| `ABGF-VN-003` | For base greater than one and positive depth weighted q-power energy matches carry mass exactly when q sigma minus eta equals one and the fixed quadratic unweighted specialization selects sigma equals one half | `KERNEL_CHECKED` | `GF-529 GreenFrame.VariableNormSigma.weightedPowerEnergy_eq_closedForm`; `GF-530 GreenFrame.VariableNormSigma.weightedPowerEnergy_eq_carryMassAtDepth_iff`; `GF-531 GreenFrame.VariableNormSigma.compatibilityDefect_eq_zero_iff`; `GF-532 GreenFrame.VariableNormSigma.canonicalCompatibility_iff`; `GF-533 GreenFrame.VariableNormSigma.neutralWeightCompatibility_iff`; `GF-534 GreenFrame.VariableNormSigma.quadraticWeightCompatibility_iff`; `GF-535 GreenFrame.VariableNormSigma.adaptivePowerCompatibility`; `GF-536 GreenFrame.VariableNormSigma.adaptiveWeightCompatibility` |
+| `ABGF-VN-004` | The q-dual finite readout at q equals two is exactly the original linear sum | `KERNEL_CHECKED` | `GF-537 GreenFrame.VariableNormSigma.qDualReadout_two` |
+| `ABGF-WEYL-001` | A Weyl family is obtained from the Schur complement of the log n generator | `FUTURE_LAYER` | No theorem IDs. Deliberately outside the v2.2 theorem surface. |

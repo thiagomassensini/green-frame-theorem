@@ -1,10 +1,10 @@
 {
   "schema": "org.green-frame.release-contract/v2",
   "release": {
-    "version": "2.1.0",
-    "tag": "v2.1.0",
-    "date": "2026-08-09",
-    "notes": ".release/v2.1.0.md",
+    "version": "2.2.0",
+    "tag": "v2.2.0",
+    "date": "2026-08-14",
+    "notes": ".release/v2.2.0.md",
     "tagger": {
       "name": "github-actions[bot]",
       "email": "41898282+github-actions[bot]@users.noreply.github.com",
@@ -29,7 +29,7 @@
   "research": {
     "directory": "research/inputs",
     "manifest": "research/source-manifest.json",
-    "expected_count": 16,
+    "expected_count": 17,
     "primary": "TEOREMA_FRAME_GREEN_TODAS_AS_BASES.md",
     "materialized_copy": "docs/90_PAPER_SPECIFICATION.md"
   },
@@ -49,10 +49,10 @@
   },
   "claims": {
     "ledger_schema": "org.green-frame.claim-ledger/v2",
-    "ledger_sha256": "35abae79a8afdb1abfee6ff2de866d47b9ab396c39ad535809e104d295f98f33",
-    "registry_count": 511,
+    "ledger_sha256": "1b630b9b9ffac0b5cec9d57597e92b391c4793679551338768039d94adabd3ae",
+    "registry_count": 545,
     "status_counts": {
-      "KERNEL_CHECKED": 22,
+      "KERNEL_CHECKED": 26,
       "FUTURE_LAYER": 1
     },
     "coefficient_split": {
@@ -62,8 +62,8 @@
     },
     "canonical_bulk_witness": "(base,n)=(2,4) on twoFourWitnessState=e4",
     "expected_counts": {
-      "paper": 23,
-      "kernel": 22,
+      "paper": 27,
+      "kernel": 26,
       "conditional": 0,
       "open": 0,
       "future": 1
@@ -91,6 +91,10 @@
       "ABGF-FS-002",
       "ABGF-FS-003",
       "ABGF-FS-004",
+      "ABGF-VN-001",
+      "ABGF-VN-002",
+      "ABGF-VN-003",
+      "ABGF-VN-004",
       "ABGF-WEYL-001"
     ],
     "kernel_required": [
@@ -115,7 +119,11 @@
       "ABGF-FS-001",
       "ABGF-FS-002",
       "ABGF-FS-003",
-      "ABGF-FS-004"
+      "ABGF-FS-004",
+      "ABGF-VN-001",
+      "ABGF-VN-002",
+      "ABGF-VN-003",
+      "ABGF-VN-004"
     ],
     "conditional_required": [],
     "open_required": [],
@@ -140,6 +148,7 @@
       "docs/40_POISSON_COMPLETION.md",
       "docs/50_FINITE_SECTIONS.md",
       "docs/60_CONSTANT_OPTIMIZATION.md",
+      "docs/65_VARIABLE_NORM_AND_SIGMA.md",
       "docs/70_FUTURE_WEYL_LAYER.md",
       "docs/RELEASE_AUDIT_V2.md",
       "docs/RECONSTRUCTION_CONTRACT.md",

@@ -1,6 +1,6 @@
 {
   "title": "Green Frame Theorem",
-  "description": "Lean 4 kernel-checked core and preserved research corpus for the concrete All-Bases Green Frame project, with an explicit 23-claim boundary and exact-SHA kernel and source-integrity evidence.",
+  "description": "Lean 4 kernel-checked core and preserved research corpus for the concrete All-Bases Green Frame project, including exact variable-norm, positional sigma-derivative, transverse-energy, and amplitude-to-mass compatibility theorems, with an explicit 27-claim boundary and exact-SHA evidence.",
   "creators": [
     {
       "name": "Motta, Thiago"
@@ -8,14 +8,16 @@
   ],
   "license": "MIT",
   "upload_type": "software",
-  "version": "2.1.0",
-  "publication_date": "2026-08-09",
+  "version": "2.2.0",
+  "publication_date": "2026-08-14",
   "keywords": [
     "Lean 4",
     "frame theory",
     "discrete Green operator",
     "carry geometry",
-    "Poisson reconstruction"
+    "Poisson reconstruction",
+    "variable quadratic norm",
+    "positional sigma rigidity"
   ],
   "related_identifiers": [
     {

@@ -1,6 +1,6 @@
 # Research inputs
 
-These files are the user-supplied mathematical notes and computational laboratories used to reconstruct the official Green Frame formalization.
+These 17 files are the user-supplied mathematical notes and computational laboratories used to reconstruct and extend the official Green Frame formalization.
 
 They are preserved byte-for-byte under `research/inputs/`. Their SHA-256 digests are fixed in `SOURCE_MANIFEST.md`.
 

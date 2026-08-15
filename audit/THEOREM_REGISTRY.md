@@ -1,6 +1,6 @@
 # Theorem Registry
 
-The registry contains exactly **511** named Lean theorems reachable from `GreenFrame.lean`.
+The registry contains exactly **545** named Lean theorems reachable from `GreenFrame.lean`.
 
 | ID | Declaration | Source |
 |---|---|---|
@@ -515,3 +515,37 @@ The registry contains exactly **511** named Lean theorems reachable from `GreenF
 | `GF-509` | `GreenFrame.Concrete.concreteEmbeddedCanonicalAnalysis_tendsto` | `GreenFrame/Concrete/Finite/ConditionalParsevalLimit.lean:405` |
 | `GF-510` | `GreenFrame.Concrete.concreteEmbeddedFinitePoisson_intertwining` | `GreenFrame/Concrete/Finite/FinitePoissonLimit.lean:692` |
 | `GF-511` | `GreenFrame.Concrete.concreteEmbeddedFinitePoisson_tendsto` | `GreenFrame/Concrete/Finite/FinitePoissonLimit.lean:790` |
+| `GF-512` | `GreenFrame.VariableNormSigma.quadraticMeasurement_eq_zero_iff` | `GreenFrame/Analysis/VariableNormSigma.lean:49` |
+| `GF-513` | `GreenFrame.VariableNormSigma.positiveDefiniteMeasurementFamily_zero_iff` | `GreenFrame/Analysis/VariableNormSigma.lean:65` |
+| `GF-514` | `GreenFrame.VariableNormSigma.powerScoreNumerator_eq_zero_iff` | `GreenFrame/Analysis/VariableNormSigma.lean:78` |
+| `GF-515` | `GreenFrame.VariableNormSigma.variableSigmaNativeState_eq_trigonometric` | `GreenFrame/Analysis/VariableNormSigma.lean:101` |
+| `GF-516` | `GreenFrame.VariableNormSigma.hasDerivAt_variableSigmaNativeState_sigma` | `GreenFrame/Analysis/VariableNormSigma.lean:132` |
+| `GF-517` | `GreenFrame.VariableNormSigma.hasDerivAt_variableSigmaNativeState_time` | `GreenFrame/Analysis/VariableNormSigma.lean:146` |
+| `GF-518` | `GreenFrame.VariableNormSigma.variableSigmaNativeState_timeDerivative_eq_I_mul_sigmaDerivative` | `GreenFrame/Analysis/VariableNormSigma.lean:164` |
+| `GF-519` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.hasDerivAt_resultant_sigma` | `GreenFrame/Analysis/VariableNormSigma.lean:197` |
+| `GF-520` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.hasDerivAt_resultant_time` | `GreenFrame/Analysis/VariableNormSigma.lean:207` |
+| `GF-521` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.timeDerivative_eq_I_mul_sigmaDerivative` | `GreenFrame/Analysis/VariableNormSigma.lean:219` |
+| `GF-522` | `GreenFrame.VariableNormSigma.unpackComplex_I_mul` | `GreenFrame/Analysis/VariableNormSigma.lean:371` |
+| `GF-523` | `GreenFrame.VariableNormSigma.planeDet_self_quarterTurn` | `GreenFrame/Analysis/VariableNormSigma.lean:375` |
+| `GF-524` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.jacobianDeterminant_eq_energy` | `GreenFrame/Analysis/VariableNormSigma.lean:382` |
+| `GF-525` | `GreenFrame.VariableNormSigma.planeEnergy_pos_iff` | `GreenFrame/Analysis/VariableNormSigma.lean:390` |
+| `GF-526` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.jacobianDeterminant_pos` | `GreenFrame/Analysis/VariableNormSigma.lean:409` |
+| `GF-527` | `GreenFrame.VariableNormSigma.linearizedTransverseEnergy` | `GreenFrame/Analysis/VariableNormSigma.lean:423` |
+| `GF-528` | `GreenFrame.VariableNormSigma.linearizedTransverseEnergy_minimized_at_zero_timeShift` | `GreenFrame/Analysis/VariableNormSigma.lean:433` |
+| `GF-529` | `GreenFrame.VariableNormSigma.weightedPowerEnergy_eq_closedForm` | `GreenFrame/Analysis/VariableNormSigma.lean:457` |
+| `GF-530` | `GreenFrame.VariableNormSigma.weightedPowerEnergy_eq_carryMassAtDepth_iff` | `GreenFrame/Analysis/VariableNormSigma.lean:468` |
+| `GF-531` | `GreenFrame.VariableNormSigma.compatibilityDefect_eq_zero_iff` | `GreenFrame/Analysis/VariableNormSigma.lean:479` |
+| `GF-532` | `GreenFrame.VariableNormSigma.canonicalCompatibility_iff` | `GreenFrame/Analysis/VariableNormSigma.lean:484` |
+| `GF-533` | `GreenFrame.VariableNormSigma.neutralWeightCompatibility_iff` | `GreenFrame/Analysis/VariableNormSigma.lean:490` |
+| `GF-534` | `GreenFrame.VariableNormSigma.quadraticWeightCompatibility_iff` | `GreenFrame/Analysis/VariableNormSigma.lean:504` |
+| `GF-535` | `GreenFrame.VariableNormSigma.adaptivePowerCompatibility` | `GreenFrame/Analysis/VariableNormSigma.lean:512` |
+| `GF-536` | `GreenFrame.VariableNormSigma.adaptiveWeightCompatibility` | `GreenFrame/Analysis/VariableNormSigma.lean:520` |
+| `GF-537` | `GreenFrame.VariableNormSigma.qDualReadout_two` | `GreenFrame/Analysis/VariableNormSigma.lean:532` |
+| `GF-538` | `GreenFrame.VariableNormSigma.hasStrictDerivAt_variableSigmaNativeStateComplex` | `GreenFrame/Analysis/VariableNormSigma.lean:243` |
+| `GF-539` | `GreenFrame.VariableNormSigma.variableSigmaNativeStateComplex_at_real_parameters` | `GreenFrame/Analysis/VariableNormSigma.lean:258` |
+| `GF-540` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.hasStrictDerivAt_complexResultant` | `GreenFrame/Analysis/VariableNormSigma.lean:281` |
+| `GF-541` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_at_real_parameters` | `GreenFrame/Analysis/VariableNormSigma.lean:291` |
+| `GF-542` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.complexDerivative_at_real_parameters` | `GreenFrame/Analysis/VariableNormSigma.lean:299` |
+| `GF-543` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_locally_injective` | `GreenFrame/Analysis/VariableNormSigma.lean:311` |
+| `GF-544` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_zero_isolated` | `GreenFrame/Analysis/VariableNormSigma.lean:325` |
+| `GF-545` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.resultant_zero_isolated_at_real_parameters` | `GreenFrame/Analysis/VariableNormSigma.lean:342` |

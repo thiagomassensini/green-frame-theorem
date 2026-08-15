@@ -2,7 +2,7 @@
 
 ## Preserved research corpus
 
-The 16 user-supplied mathematical notes and computational laboratories are
+The 17 user-supplied mathematical notes and computational laboratories are
 preserved byte-for-byte under `research/inputs/`.  The authoritative filenames
 and SHA-256 digests are versioned in `research/source-manifest.json`; the human
 table is `research/SOURCE_MANIFEST.md`.
@@ -25,15 +25,16 @@ The primary mathematical source is
 Markdown proofs are the mathematical specification.  Python laboratories are
 finite or numerical evidence.  Neither is a Lean proof dependency.  Only
 registered declarations in the public import closure that pass the pinned
-kernel build and named axiom audit may back the 22 `KERNEL_CHECKED` claims.
-The normalized finite-section and finite-Poisson limits are included in those
-22 rows. Weyl remains `FUTURE_LAYER` without theorem evidence.
+kernel build and named axiom audit may back the 26 `KERNEL_CHECKED` claims.
+The normalized finite-section and finite-Poisson limits and the variable-norm
+sigma investigation are included in those 26 rows. Weyl remains
+`FUTURE_LAYER` without theorem evidence.
 
 ## Generated evidence
 
 `audit/evidence/source-provenance.json` records the verified source set and
 digests for the exact audit run.  The audit manifest hashes that report.  Both
-are included in the checksummed, permanent v2.1 release bundle.
+are included in the checksummed, permanent v2.2 release bundle.
 
 ## Recovery provenance
 

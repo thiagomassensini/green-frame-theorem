@@ -9,6 +9,7 @@ import GreenFrame.Analysis.CanonicalParseval
 import GreenFrame.Analysis.PoissonCompletion
 import GreenFrame.Analysis.GraphRange
 import GreenFrame.Analysis.NontrivialBulk
+import GreenFrame.Analysis.VariableNormSigma
 import GreenFrame.Finite.Sections
 import GreenFrame.Finite.StrongLimit
 import GreenFrame.Concrete.Arithmetic.PositionalDepth

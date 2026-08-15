@@ -121,6 +121,6 @@ because it belongs to `G1`, which is external in the v2 split.
 - The horizontal off-base theorem is an elementary-atlas resolution; it does
   not imply Poisson reconstruction.
 - `ABGF-FS-004`, strong convergence of the common-space finite Poisson
-  operators, is proved by `GF-510` and `GF-511` in v2.1.
+  operators, is proved by `GF-510` and `GF-511` and remains part of v2.2.
 - `ABGF-WEYL-001` is `FUTURE_LAYER`. A static bounded map `M_AB` is not the
   parameter-dependent Schur complement of a `log n` generator.
