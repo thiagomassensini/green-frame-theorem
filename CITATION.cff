@@ -7,7 +7,7 @@ authors:
     given-names: Thiago
 repository-code: "https://github.com/thiagomassensini/green-frame-theorem"
 version: 2.2.0
-date-released: 2026-08-14
+date-released: 2026-08-15
 license: MIT
 keywords:
   - Lean 4

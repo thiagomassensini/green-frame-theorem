@@ -203,6 +203,6 @@ operator, or a Weyl family.
 ## Citation and history
 
 Citation metadata is in `CITATION.cff` and `.zenodo.json`. Tags `v1.0.0`,
-`v2.0.0`, and `v2.1.0` remain unchanged as historical material. Release `v2.2.0` is
-evidence only for the exact commit, tree and Actions runs recorded in its
-audit manifest.
+`v2.0.0`, and `v2.1.0` remain unchanged as historical material. Release
+`v2.2.0` is evidence only for the exact commit, tree and Actions runs recorded
+in its audit manifest.
