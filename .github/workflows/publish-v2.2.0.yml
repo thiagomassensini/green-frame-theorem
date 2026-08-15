@@ -379,9 +379,9 @@ jobs:
                   [.gates[].id] == ["G1","G2","G3","G4","G5","G6","G7"] and
                   all(.gates[]; .status == "PASS") and
                   .counts.gates == 7 and
-                  .counts.research_inputs == 16 and
-                  .counts.paper_claims == 23 and
-                  .counts.kernel_claims == 22 and
+                  .counts.research_inputs == 17 and
+                  .counts.paper_claims == 27 and
+                  .counts.kernel_claims == 26 and
                   .counts.conditional_claims == 0 and
                   .counts.open_claims == 0 and
                   .counts.future_claims == 1 and
@@ -599,9 +599,9 @@ jobs:
               [.gates[].id] == ["G1","G2","G3","G4","G5","G6","G7"] and
               all(.gates[]; .status == "PASS") and
               .counts.gates == 7 and
-              .counts.research_inputs == 16 and
-              .counts.paper_claims == 23 and
-              .counts.kernel_claims == 22 and
+              .counts.research_inputs == 17 and
+              .counts.paper_claims == 27 and
+              .counts.kernel_claims == 26 and
               .counts.conditional_claims == 0 and
               .counts.open_claims == 0 and
               .counts.future_claims == 1 and
