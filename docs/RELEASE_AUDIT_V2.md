@@ -16,7 +16,8 @@ success total is accepted as a substitute.
 7. Cross-consistency of every identity and count above.
 
 The release contract also fixes the exact SHA-256 of the 27-row machine
-ledger, its GF-545 registry count, status summary, coefficient split and
+ledger, its registry count (GF-545 at the historical release; GF-577 in the
+post-release molecular TFVD extension), status summary, coefficient split and
 canonical `(base,n)=(2,4)` witness. G2 and G7 independently reject drift in
 those fields. The publisher compares the ledger, theorem-registry and research
 manifest digests from the audited assets with the exact checkout before any

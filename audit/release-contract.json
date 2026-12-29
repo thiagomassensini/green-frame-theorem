@@ -49,8 +49,8 @@
   },
   "claims": {
     "ledger_schema": "org.green-frame.claim-ledger/v2",
-    "ledger_sha256": "1b630b9b9ffac0b5cec9d57597e92b391c4793679551338768039d94adabd3ae",
-    "registry_count": 545,
+    "ledger_sha256": "df7fb61abb154c50c7537dfd646397bc4932198d5969786ceca1f7125b1aa699",
+    "registry_count": 577,
     "status_counts": {
       "KERNEL_CHECKED": 26,
       "FUTURE_LAYER": 1

@@ -1,6 +1,6 @@
 # Theorem Registry
 
-The registry contains exactly **545** named Lean theorems reachable from `GreenFrame.lean`.
+The registry contains exactly **577** named Lean theorems reachable from `GreenFrame.lean`.
 
 | ID | Declaration | Source |
 |---|---|---|
@@ -549,3 +549,35 @@ The registry contains exactly **545** named Lean theorems reachable from `GreenF
 | `GF-543` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_locally_injective` | `GreenFrame/Analysis/VariableNormSigma.lean:311` |
 | `GF-544` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.complexResultant_zero_isolated` | `GreenFrame/Analysis/VariableNormSigma.lean:325` |
 | `GF-545` | `GreenFrame.VariableNormSigma.FinitePositionalStencil.resultant_zero_isolated_at_real_parameters` | `GreenFrame/Analysis/VariableNormSigma.lean:342` |
+| `GF-546` | `GreenFrame.Concrete.MolecularTFVD.greenColumnOverlap_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:59` |
+| `GF-547` | `GreenFrame.Concrete.MolecularTFVD.greenColumnObserver_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:77` |
+| `GF-548` | `GreenFrame.Concrete.MolecularTFVD.causal_eq_scaled_centered` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:89` |
+| `GF-549` | `GreenFrame.Concrete.MolecularTFVD.projective_molecular_readout_energy` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:95` |
+| `GF-550` | `GreenFrame.Concrete.MolecularTFVD.greenGram_ordered_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:105` |
+| `GF-551` | `GreenFrame.Concrete.MolecularTFVD.greenGram_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:129` |
+| `GF-552` | `GreenFrame.Concrete.MolecularTFVD.greenObserver_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:139` |
+| `GF-553` | `GreenFrame.Concrete.MolecularTFVD.greenColumn_zero_eq_slope` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:162` |
+| `GF-554` | `GreenFrame.Concrete.MolecularTFVD.greenReturnSlope_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:169` |
+| `GF-555` | `GreenFrame.Concrete.MolecularTFVD.greenReturnValue_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:175` |
+| `GF-556` | `GreenFrame.Concrete.MolecularTFVD.scan_eq_sums` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:191` |
+| `GF-557` | `GreenFrame.Concrete.MolecularTFVD.scan_greenGram_row` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:221` |
+| `GF-558` | `GreenFrame.Concrete.MolecularTFVD.gramEntry_symm` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:238` |
+| `GF-559` | `GreenFrame.Concrete.MolecularTFVD.finiteSynthesis_energy_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:251` |
+| `GF-560` | `GreenFrame.Concrete.MolecularTFVD.streamEnergy_eq_gram` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:279` |
+| `GF-561` | `GreenFrame.Concrete.MolecularTFVD.finiteSynthesis_energy_stream_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:313` |
+| `GF-562` | `GreenFrame.Concrete.MolecularTFVD.fullPortEnergy_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:321` |
+| `GF-563` | `GreenFrame.Concrete.MolecularTFVD.fullPortReadout_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:355` |
+| `GF-564` | `GreenFrame.Concrete.MolecularTFVD.nativeCarryRatio_norm_lt_one` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:381` |
+| `GF-565` | `GreenFrame.Concrete.MolecularTFVD.molecularObserver_eq_nativeRatio` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:395` |
+| `GF-566` | `GreenFrame.Concrete.MolecularTFVD.nativeFullPortEnergy_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:401` |
+| `GF-567` | `GreenFrame.Concrete.MolecularTFVD.nativeFullPortReadout_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:411` |
+| `GF-568` | `GreenFrame.Concrete.MolecularTFVD.nativeTowerTFVD_eq_scaledCentered` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:425` |
+| `GF-569` | `GreenFrame.Concrete.MolecularTFVD.projective_molecular_complex_energy` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:438` |
+| `GF-570` | `GreenFrame.Concrete.MolecularTFVD.energyScan_eq` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:460` |
+| `GF-571` | `GreenFrame.Concrete.MolecularTFVD.energyScan_synthesis_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:477` |
+| `GF-572` | `GreenFrame.Concrete.MolecularTFVD.greenColumn_causal_impulse` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:484` |
+| `GF-573` | `GreenFrame.Concrete.MolecularTFVD.valueReturn_causal_zero` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:508` |
+| `GF-574` | `GreenFrame.Concrete.MolecularTFVD.observerScan_eq` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:521` |
+| `GF-575` | `GreenFrame.Concrete.MolecularTFVD.fullEnergyScan_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:541` |
+| `GF-576` | `GreenFrame.Concrete.MolecularTFVD.fullReadoutScan_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:558` |
+| `GF-577` | `GreenFrame.Concrete.MolecularTFVD.complexFullEnergyScan_hasSum` | `GreenFrame/Concrete/Analysis/MolecularTFVDGreenMetric.lean:579` |
