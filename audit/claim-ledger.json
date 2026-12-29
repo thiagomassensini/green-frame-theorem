@@ -1,7 +1,7 @@
 {
   "schema": "org.green-frame.claim-ledger/v2",
   "release": "2.2.0",
-  "registry_count": 545,
+  "registry_count": 577,
   "count": 27,
   "status_counts": {
     "KERNEL_CHECKED": 26,

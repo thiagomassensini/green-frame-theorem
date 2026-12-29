@@ -1,6 +1,6 @@
 {
   "schema": "org.green-frame.theorem-registry/v1",
-  "count": 545,
+  "count": 577,
   "theorems": [
     {
       "id": "GF-001",
@@ -2726,6 +2726,166 @@
       "id": "GF-545",
       "name": "resultant_zero_isolated_at_real_parameters",
       "qualified": "GreenFrame.VariableNormSigma.FinitePositionalStencil.resultant_zero_isolated_at_real_parameters"
+    },
+    {
+      "id": "GF-546",
+      "name": "greenColumnOverlap_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.greenColumnOverlap_hasSum"
+    },
+    {
+      "id": "GF-547",
+      "name": "greenColumnObserver_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.greenColumnObserver_hasSum"
+    },
+    {
+      "id": "GF-548",
+      "name": "causal_eq_scaled_centered",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.causal_eq_scaled_centered"
+    },
+    {
+      "id": "GF-549",
+      "name": "projective_molecular_readout_energy",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.projective_molecular_readout_energy"
+    },
+    {
+      "id": "GF-550",
+      "name": "greenGram_ordered_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.greenGram_ordered_hasSum"
+    },
+    {
+      "id": "GF-551",
+      "name": "greenGram_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.greenGram_hasSum"
+    },
+    {
+      "id": "GF-552",
+      "name": "greenObserver_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.greenObserver_hasSum"
+    },
+    {
+      "id": "GF-553",
+      "name": "greenColumn_zero_eq_slope",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.greenColumn_zero_eq_slope"
+    },
+    {
+      "id": "GF-554",
+      "name": "greenReturnSlope_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.greenReturnSlope_hasSum"
+    },
+    {
+      "id": "GF-555",
+      "name": "greenReturnValue_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.greenReturnValue_hasSum"
+    },
+    {
+      "id": "GF-556",
+      "name": "scan_eq_sums",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.scan_eq_sums"
+    },
+    {
+      "id": "GF-557",
+      "name": "scan_greenGram_row",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.scan_greenGram_row"
+    },
+    {
+      "id": "GF-558",
+      "name": "gramEntry_symm",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.gramEntry_symm"
+    },
+    {
+      "id": "GF-559",
+      "name": "finiteSynthesis_energy_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.finiteSynthesis_energy_hasSum"
+    },
+    {
+      "id": "GF-560",
+      "name": "streamEnergy_eq_gram",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.streamEnergy_eq_gram"
+    },
+    {
+      "id": "GF-561",
+      "name": "finiteSynthesis_energy_stream_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.finiteSynthesis_energy_stream_hasSum"
+    },
+    {
+      "id": "GF-562",
+      "name": "fullPortEnergy_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.fullPortEnergy_hasSum"
+    },
+    {
+      "id": "GF-563",
+      "name": "fullPortReadout_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.fullPortReadout_hasSum"
+    },
+    {
+      "id": "GF-564",
+      "name": "nativeCarryRatio_norm_lt_one",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.nativeCarryRatio_norm_lt_one"
+    },
+    {
+      "id": "GF-565",
+      "name": "molecularObserver_eq_nativeRatio",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.molecularObserver_eq_nativeRatio"
+    },
+    {
+      "id": "GF-566",
+      "name": "nativeFullPortEnergy_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.nativeFullPortEnergy_hasSum"
+    },
+    {
+      "id": "GF-567",
+      "name": "nativeFullPortReadout_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.nativeFullPortReadout_hasSum"
+    },
+    {
+      "id": "GF-568",
+      "name": "nativeTowerTFVD_eq_scaledCentered",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.nativeTowerTFVD_eq_scaledCentered"
+    },
+    {
+      "id": "GF-569",
+      "name": "projective_molecular_complex_energy",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.projective_molecular_complex_energy"
+    },
+    {
+      "id": "GF-570",
+      "name": "energyScan_eq",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.energyScan_eq"
+    },
+    {
+      "id": "GF-571",
+      "name": "energyScan_synthesis_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.energyScan_synthesis_hasSum"
+    },
+    {
+      "id": "GF-572",
+      "name": "greenColumn_causal_impulse",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.greenColumn_causal_impulse"
+    },
+    {
+      "id": "GF-573",
+      "name": "valueReturn_causal_zero",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.valueReturn_causal_zero"
+    },
+    {
+      "id": "GF-574",
+      "name": "observerScan_eq",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.observerScan_eq"
+    },
+    {
+      "id": "GF-575",
+      "name": "fullEnergyScan_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.fullEnergyScan_hasSum"
+    },
+    {
+      "id": "GF-576",
+      "name": "fullReadoutScan_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.fullReadoutScan_hasSum"
+    },
+    {
+      "id": "GF-577",
+      "name": "complexFullEnergyScan_hasSum",
+      "qualified": "GreenFrame.Concrete.MolecularTFVD.complexFullEnergyScan_hasSum"
     }
   ]
 }

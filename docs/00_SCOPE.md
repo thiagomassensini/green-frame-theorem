@@ -9,7 +9,9 @@ exact-SHA release audit.
 ## Audited theorem surface
 
 The v2.2 registry is contiguous from `GF-001` through `GF-545` and contains 545
-public theorem declarations. The 27 contracted claims have the following exact
+public theorem declarations at the historical release tag. The molecular TFVD
+extension adds 32 audited declarations (`GF-546`--`GF-577`), without changing
+the 27 paper claims. The 27 contracted claims have the following exact
 partition:
 
 | Status | Count | Meaning |

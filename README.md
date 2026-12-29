@@ -47,6 +47,14 @@ The final release contract is 27 = 26 + 1:
 No claim receives a kernel status until all cited qualified declarations and
 their final GF IDs pass the seven gates at the exact release SHA.
 
+## Molecular TFVD extension
+
+The post-v2.2 molecular layer gives the distance-only Green Gram, geometric
+observer transport, and exact constant-size scans of the full infinite energy
+of finite-support centered ports. It uses the native camera ratio and retains
+both return directions and their crossing. See [the research note](docs/MOLECULAR_TFVD_GREEN_METRIC.md).
+The 27 historical paper claims and the v2.2.0 publication are unchanged.
+
 ## Concrete vertical and horizontal content
 
 For every positive integer coordinate, the canonical cameras range over all

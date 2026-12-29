@@ -1,7 +1,8 @@
 # ABGF claim ledger — v2.2 GF-545 closure
 
 This ledger maps all 27 primary claims to the contiguous registry `GF-001`
-through `GF-545`. The 26 `KERNEL_CHECKED` rows are release evidence only in
+through `GF-545` in the historical v2.2 paper closure. The post-release molecular TFVD
+extension registers `GF-546`--`GF-577` without changing the paper claims. The 26 `KERNEL_CHECKED` rows are release evidence only in
 conjunction with the exact-SHA audit manifest that records successful
 reachability, build, named-axiom and seven-gate checks. The machine-readable
 ledger is byte-anchored by the v2.2 release contract.
